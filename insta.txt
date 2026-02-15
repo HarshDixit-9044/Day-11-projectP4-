@@ -1,0 +1,15 @@
+1.Authentication
+        .register
+        .login
+        .logout(token blacklisting)
+        .[OTP based registration]
+
+2.Post
+    .create
+    .can see the feed
+    .like posts(collections)
+    .save posts
+
+3.Users
+    .followers
+    .following
